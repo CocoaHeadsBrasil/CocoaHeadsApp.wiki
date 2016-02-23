@@ -81,7 +81,7 @@ Todo o desenvolvimento do app está concentrado no github. Portanto, para gerenc
 1. Quando uma nova issue é criada, ela entra `in review`. Assim, os participantes do projeto podem conversar a respeito e colaborar com a proposta.
 2. Uma prosposta pode ser negada (`Declined`) ou transformada em item do backlog do projeto (`Onboard`).
 3. As `issues` em `onboard` podem começar a serem desenvolvidas (`In progress`).
-4. Quando o desenvolvimento da feature é completado, o desenvolvedor por criar um pull request e associar à issue (`Waiting PR review`).
+4. Quando o desenvolvimento da feature é completado, o desenvolvedor pode criar um pull request e associar à issue (`Waiting PR review`).
 5. Os demais participantes do projeto podem revisar os pull requests (`In PR review`).
 6. Quando for feito o merge, aquela issue é encerrada (`Delivered`).
 
