@@ -1,0 +1,1 @@
+For the english version, go to [here](https://github.com/CocoaHeadsBrasil/CocoaHeadsApp/wiki/En:Home)
